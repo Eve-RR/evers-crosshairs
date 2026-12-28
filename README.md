@@ -11,5 +11,3 @@ Press **F7** in the shooting range or a heist to adjust the bars, dot and gap on
 3. Enable the mod in PDML, then turn on **Use saved crosshair in heists** and **Show crosshair** in the mod settings.
 
 Turn off **Weapon spread** to control the center gap manually. With spread enabled the preview shows a static reference and the weapon controls the actual gap in game. F7 leaves the heist running.
-
-Open the generated `Tools/START-HERE.html` in your browser. The tests simulate graph logic and check the guide and clipboard data. Compile and verify the actual assets in the editor and in game separately.
