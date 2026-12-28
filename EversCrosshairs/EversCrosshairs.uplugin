@@ -1,0 +1,33 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "Ever's Crosshairs",
+	"Description": "Change your crosshair with a built in menu and preview! (WIP)",
+	"Category": "Modding",
+	"CreatedBy": "Ever",
+	"CreatedByURL": "https://modworkshop.net/user/ever",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Plugins": [
+		{
+			"Name": "PDML",
+			"Enabled": true,
+			"SemVersion": "EA_0.1.7"
+		}
+	],
+	"ModAuthors": [
+		"Ever"
+	],
+	"ModPageURL": "https://modworkshop.net/mod/60632",
+	"EnabledByDefault": true,
+	"SemVersion": "1.0.0",
+	"ModEnvironment": "Client",
+	"ModLoaderVersion": "EA_0.1.7",
+	"RequiredOnRemote": false
+}

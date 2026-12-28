@@ -1,0 +1,2498 @@
+{
+  "/Game/UI/Widgets/HUD/Generic/WBP_UI_Widget_CrosshairVisuals.WBP_UI_Widget_CrosshairVisuals_C:OnGeometeryUpdated": {
+    "static": false,
+    "pure": false,
+    "args": []
+  },
+  "/Game/UI/Widgets/HUD/Generic/WBP_UI_Widget_CrosshairVisuals.WBP_UI_Widget_CrosshairVisuals_C:SetBarSize": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "Length",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "Width",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Game/UI/Widgets/HUD/Generic/WBP_UI_Widget_CrosshairVisuals.WBP_UI_Widget_CrosshairVisuals_C:SetCrosshairColour": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InNewBarColour",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ],
+      [
+        "InNewDotColor",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Game/UI/Widgets/HUD/Generic/WBP_UI_Widget_CrosshairVisuals.WBP_UI_Widget_CrosshairVisuals_C:SetDotSize": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "DotSize",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Game/UI/Widgets/HUD/Generic/WBP_UI_Widget_CrosshairVisuals.WBP_UI_Widget_CrosshairVisuals_C:UpdateScale": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "CurrentScale",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Game/UI/Widgets/HUD/Generic/WBP_UI_Widget_CrosshairVisuals.WBP_UI_Widget_CrosshairVisuals_C:UpdateSettings": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InCrosshairSettings",
+        "Struct",
+        false,
+        "/Script/Starbreeze.SBZCrosshairSettings",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Game/UI/Widgets/HUD/Generic/WBP_UI_Widget_CrosshairVisuals.WBP_UI_Widget_CrosshairVisuals_C:UpdateVisibility": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "IsVisible",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/PDML/Blueprints/Settings/WBP_PDML_ColorPreview.WBP_PDML_ColorPreview_C:Initialize": {
+    "static": false,
+    "pure": false,
+    "args": []
+  },
+  "/PDML/Blueprints/Settings/WBP_PDML_ColorPreview.WBP_PDML_ColorPreview_C:SetColor": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InColor",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.Controller:SetIgnoreLookInput": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "bNewLookInput",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.Controller:SetIgnoreMoveInput": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "bNewMoveInput",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.GameplayStatics:GetPlayerController": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "WorldContextObject",
+        "Object",
+        false,
+        "/Script/CoreUObject.Object",
+        true,
+        false
+      ],
+      [
+        "PlayerIndex",
+        "Int",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Object",
+        true,
+        "/Script/Engine.PlayerController",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.GameplayStatics:GetRealTimeSeconds": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "WorldContextObject",
+        "Object",
+        false,
+        "/Script/CoreUObject.Object",
+        true,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Double",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:Add_DoubleDouble": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Double",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:BooleanAND": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:BooleanOR": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:BreakColor": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "InColor",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ],
+      [
+        "R",
+        "Float",
+        true,
+        null,
+        false,
+        false
+      ],
+      [
+        "G",
+        "Float",
+        true,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Float",
+        true,
+        null,
+        false,
+        false
+      ],
+      [
+        "A",
+        "Float",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:BreakVector2D": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "InVec",
+        "Struct",
+        false,
+        "/Script/CoreUObject.Vector2D",
+        false,
+        false
+      ],
+      [
+        "X",
+        "Double",
+        true,
+        null,
+        false,
+        false
+      ],
+      [
+        "Y",
+        "Double",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:Divide_DoubleDouble": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Double",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:EqualEqual_IntInt": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Int",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Int",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:EqualEqual_LinearColorLinearColor": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ],
+      [
+        "B",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:EqualEqual_NameName": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Name",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Name",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:EqualEqual_ObjectObject": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Object",
+        false,
+        "/Script/CoreUObject.Object",
+        false,
+        false
+      ],
+      [
+        "B",
+        "Object",
+        false,
+        "/Script/CoreUObject.Object",
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:FClamp": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "Value",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "min",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "max",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Double",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:FMax": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Double",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:Greater_DoubleDouble": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:GridSnap_Float": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "Location",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "GridSize",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Double",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:Less_DoubleDouble": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:MakeColor": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "R",
+        "Float",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "G",
+        "Float",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Float",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "A",
+        "Float",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Struct",
+        true,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:MakeVector2D": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "X",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "Y",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Struct",
+        true,
+        "/Script/CoreUObject.Vector2D",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:Multiply_DoubleDouble": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Double",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:NearlyEqual_FloatFloat": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ErrorTolerance",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:NotEqual_BoolBool": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:NotEqual_LinearColorLinearColor": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ],
+      [
+        "B",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:Not_PreBool": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:SelectColor": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ],
+      [
+        "B",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ],
+      [
+        "bPickA",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Struct",
+        true,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:SelectFloat": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "bPickA",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Double",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:SelectString": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Str",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Str",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "bPickA",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Str",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetMathLibrary:Subtract_DoubleDouble": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Double",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetStringLibrary:Concat_StrStr": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Str",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Str",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Str",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetStringLibrary:Contains": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "SearchIn",
+        "Str",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "Substring",
+        "Str",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "bUseCase",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "bSearchFromEnd",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetStringLibrary:Conv_DoubleToString": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "InDouble",
+        "Double",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Str",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetStringLibrary:Conv_NameToString": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "InName",
+        "Name",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Str",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetStringLibrary:EqualEqual_StrStr": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "A",
+        "Str",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "B",
+        "Str",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetSystemLibrary:Delay": {
+    "static": true,
+    "pure": false,
+    "args": [
+      [
+        "WorldContextObject",
+        "Object",
+        false,
+        "/Script/CoreUObject.Object",
+        true,
+        false
+      ],
+      [
+        "Duration",
+        "Float",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "LatentInfo",
+        "Struct",
+        false,
+        "/Script/Engine.LatentActionInfo",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetSystemLibrary:GetGameTimeInSeconds": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "WorldContextObject",
+        "Object",
+        false,
+        "/Script/CoreUObject.Object",
+        true,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Double",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetSystemLibrary:IsValid": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "Object",
+        "Object",
+        false,
+        "/Script/CoreUObject.Object",
+        true,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetSystemLibrary:MakeLiteralName": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "Value",
+        "Name",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Name",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetSystemLibrary:RetriggerableDelay": {
+    "static": true,
+    "pure": false,
+    "args": [
+      [
+        "WorldContextObject",
+        "Object",
+        false,
+        "/Script/CoreUObject.Object",
+        true,
+        false
+      ],
+      [
+        "Duration",
+        "Float",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "LatentInfo",
+        "Struct",
+        false,
+        "/Script/Engine.LatentActionInfo",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetTextLibrary:Conv_StringToText": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "InString",
+        "Str",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Text",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.KismetTextLibrary:Conv_TextToString": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "InText",
+        "Text",
+        false,
+        null,
+        true,
+        true
+      ],
+      [
+        "ReturnValue",
+        "Str",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Engine.PlayerController:IsInputKeyDown": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "Key",
+        "Struct",
+        false,
+        "/Script/InputCore.Key",
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:GetCrosshairSettings": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "ReturnValue",
+        "Struct",
+        true,
+        "/Script/Starbreeze.SBZCrosshairSettings",
+        true,
+        true
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:GetCrosshairsBarColor": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "ReturnValue",
+        "Struct",
+        true,
+        "/Script/CoreUObject.LinearColor",
+        true,
+        true
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:GetCrosshairsBarLength": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "ReturnValue",
+        "Float",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:GetCrosshairsBarWidth": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "ReturnValue",
+        "Float",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:GetCrosshairsCenterGap": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "ReturnValue",
+        "Float",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:GetCrosshairsDotColor": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "ReturnValue",
+        "Struct",
+        true,
+        "/Script/CoreUObject.LinearColor",
+        true,
+        true
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:GetCrosshairsDotSize": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "ReturnValue",
+        "Float",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:GetCrosshairsShowAccuracy": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:GetSBZGameUserSettings": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "WorldContextObject",
+        "Object",
+        false,
+        "/Script/CoreUObject.Object",
+        true,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Object",
+        true,
+        "/Script/Starbreeze.SBZGameUserSettings",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:IsReticleEnabled": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:SetCrosshairSettings": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "CrosshairSettings",
+        "Struct",
+        false,
+        "/Script/Starbreeze.SBZCrosshairSettings",
+        true,
+        true
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:SetCrosshairsBarColor": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "Color",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:SetCrosshairsBarLength": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "Length",
+        "Float",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:SetCrosshairsBarWidth": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "Width",
+        "Float",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:SetCrosshairsCenterGap": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "Gap",
+        "Float",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:SetCrosshairsDotColor": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "Color",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:SetCrosshairsDotSize": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "Size",
+        "Float",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:SetCrosshairsShowAccuracy": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "bShowAccuracy",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/Starbreeze.SBZGameUserSettings:SetReticleEnabled": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "bEnable",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Button:SetBackgroundColor": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InBackgroundColor",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.CanvasPanel:AddChildToCanvas": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "Content",
+        "Object",
+        false,
+        "/Script/UMG.Widget",
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Object",
+        true,
+        "/Script/UMG.CanvasPanelSlot",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.CanvasPanelSlot:SetAlignment": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InAlignment",
+        "Struct",
+        false,
+        "/Script/CoreUObject.Vector2D",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.CanvasPanelSlot:SetAnchors": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InAnchors",
+        "Struct",
+        false,
+        "/Script/Slate.Anchors",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.CanvasPanelSlot:SetAutoSize": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InbAutoSize",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.CanvasPanelSlot:SetPosition": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InPosition",
+        "Struct",
+        false,
+        "/Script/CoreUObject.Vector2D",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.CanvasPanelSlot:SetSize": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InSize",
+        "Struct",
+        false,
+        "/Script/CoreUObject.Vector2D",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.CanvasPanelSlot:SetZOrder": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InZOrder",
+        "Int",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.HorizontalBoxSlot:SetPadding": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InPadding",
+        "Struct",
+        false,
+        "/Script/SlateCore.Margin",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.HorizontalBoxSlot:SetSize": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InSize",
+        "Struct",
+        false,
+        "/Script/UMG.SlateChildSize",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.HorizontalBoxSlot:SetVerticalAlignment": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InVerticalAlignment",
+        "Byte",
+        false,
+        "/Script/SlateCore.EVerticalAlignment",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Image:SetColorAndOpacity": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InColorAndOpacity",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Image:SetDesiredSizeOverride": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "DesiredSize",
+        "Struct",
+        false,
+        "/Script/CoreUObject.Vector2D",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.OverlaySlot:SetPadding": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InPadding",
+        "Struct",
+        false,
+        "/Script/SlateCore.Margin",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.PanelWidget:HasChild": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "Content",
+        "Object",
+        false,
+        "/Script/UMG.Widget",
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.SlateBlueprintLibrary:GetLocalSize": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "Geometry",
+        "Struct",
+        false,
+        "/Script/SlateCore.Geometry",
+        true,
+        true
+      ],
+      [
+        "ReturnValue",
+        "Struct",
+        true,
+        "/Script/CoreUObject.Vector2D",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.SlateBlueprintLibrary:LocalToViewport": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "WorldContextObject",
+        "Object",
+        false,
+        "/Script/CoreUObject.Object",
+        false,
+        false
+      ],
+      [
+        "Geometry",
+        "Struct",
+        false,
+        "/Script/SlateCore.Geometry",
+        true,
+        true
+      ],
+      [
+        "LocalCoordinate",
+        "Struct",
+        false,
+        "/Script/CoreUObject.Vector2D",
+        false,
+        false
+      ],
+      [
+        "PixelPosition",
+        "Struct",
+        true,
+        "/Script/CoreUObject.Vector2D",
+        false,
+        false
+      ],
+      [
+        "ViewportPosition",
+        "Struct",
+        true,
+        "/Script/CoreUObject.Vector2D",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Slider:GetValue": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "ReturnValue",
+        "Float",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Slider:SetMaxValue": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InValue",
+        "Float",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Slider:SetMinValue": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InValue",
+        "Float",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Slider:SetSliderBarColor": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InValue",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Slider:SetSliderHandleColor": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InValue",
+        "Struct",
+        false,
+        "/Script/CoreUObject.LinearColor",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Slider:SetStepSize": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InValue",
+        "Float",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Slider:SetValue": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InValue",
+        "Float",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.TextBlock:GetText": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "ReturnValue",
+        "Text",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.TextBlock:SetText": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InText",
+        "Text",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.UserWidget:AddToViewport": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "ZOrder",
+        "Int",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.UserWidget:SetDesiredSizeInViewport": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "Size",
+        "Struct",
+        false,
+        "/Script/CoreUObject.Vector2D",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.UserWidget:SetPositionInViewport": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "position",
+        "Struct",
+        false,
+        "/Script/CoreUObject.Vector2D",
+        false,
+        false
+      ],
+      [
+        "bRemoveDPIScale",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Widget:ForceLayoutPrepass": {
+    "static": false,
+    "pure": false,
+    "args": []
+  },
+  "/Script/UMG.Widget:GetCachedGeometry": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "ReturnValue",
+        "Struct",
+        true,
+        "/Script/SlateCore.Geometry",
+        true,
+        true
+      ]
+    ]
+  },
+  "/Script/UMG.Widget:GetParent": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "ReturnValue",
+        "Object",
+        true,
+        "/Script/UMG.PanelWidget",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Widget:HasMouseCapture": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Widget:InvalidateLayoutAndVolatility": {
+    "static": false,
+    "pure": false,
+    "args": []
+  },
+  "/Script/UMG.Widget:IsRendered": {
+    "static": false,
+    "pure": true,
+    "args": [
+      [
+        "ReturnValue",
+        "Bool",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Widget:RemoveFromParent": {
+    "static": false,
+    "pure": false,
+    "args": []
+  },
+  "/Script/UMG.Widget:SetIsEnabled": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "bInIsEnabled",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Widget:SetRenderOpacity": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InOpacity",
+        "Float",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Widget:SetRenderTranslation": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "Translation",
+        "Struct",
+        false,
+        "/Script/CoreUObject.Vector2D",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.Widget:SetToolTipText": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InToolTipText",
+        "Text",
+        false,
+        null,
+        true,
+        true
+      ]
+    ]
+  },
+  "/Script/UMG.Widget:SetVisibility": {
+    "static": false,
+    "pure": false,
+    "args": [
+      [
+        "InVisibility",
+        "Enum",
+        false,
+        "/Script/UMG.ESlateVisibility",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.WidgetBlueprintLibrary:GetAllWidgetsOfClass": {
+    "static": true,
+    "pure": false,
+    "args": [
+      [
+        "WorldContextObject",
+        "Object",
+        false,
+        "/Script/CoreUObject.Object",
+        false,
+        false
+      ],
+      [
+        "FoundWidgets",
+        "Array",
+        true,
+        null,
+        false,
+        false
+      ],
+      [
+        "WidgetClass",
+        "Class",
+        false,
+        "/Script/CoreUObject.Class",
+        false,
+        false
+      ],
+      [
+        "TopLevelOnly",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.WidgetBlueprintLibrary:SetFocusToGameViewport": {
+    "static": true,
+    "pure": false,
+    "args": []
+  },
+  "/Script/UMG.WidgetBlueprintLibrary:SetInputMode_GameAndUIEx": {
+    "static": true,
+    "pure": false,
+    "args": [
+      [
+        "PlayerController",
+        "Object",
+        false,
+        "/Script/Engine.PlayerController",
+        false,
+        false
+      ],
+      [
+        "InWidgetToFocus",
+        "Object",
+        false,
+        "/Script/UMG.Widget",
+        false,
+        false
+      ],
+      [
+        "InMouseLockMode",
+        "Enum",
+        false,
+        "/Script/Engine.EMouseLockMode",
+        false,
+        false
+      ],
+      [
+        "bHideCursorDuringCapture",
+        "Bool",
+        false,
+        null,
+        false,
+        false
+      ],
+      [
+        "bFlushInput",
+        "Bool",
+        false,
+        null,
+        true,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.WidgetBlueprintLibrary:SetInputMode_GameOnly": {
+    "static": true,
+    "pure": false,
+    "args": [
+      [
+        "PlayerController",
+        "Object",
+        false,
+        "/Script/Engine.PlayerController",
+        false,
+        false
+      ],
+      [
+        "bFlushInput",
+        "Bool",
+        false,
+        null,
+        true,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.WidgetLayoutLibrary:GetViewportScale": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "WorldContextObject",
+        "Object",
+        false,
+        "/Script/CoreUObject.Object",
+        true,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Float",
+        true,
+        null,
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.WidgetLayoutLibrary:GetViewportSize": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "WorldContextObject",
+        "Object",
+        false,
+        "/Script/CoreUObject.Object",
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Struct",
+        true,
+        "/Script/CoreUObject.Vector2D",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.WidgetLayoutLibrary:SlotAsCanvasSlot": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "Widget",
+        "Object",
+        false,
+        "/Script/UMG.Widget",
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Object",
+        true,
+        "/Script/UMG.CanvasPanelSlot",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.WidgetLayoutLibrary:SlotAsHorizontalBoxSlot": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "Widget",
+        "Object",
+        false,
+        "/Script/UMG.Widget",
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Object",
+        true,
+        "/Script/UMG.HorizontalBoxSlot",
+        false,
+        false
+      ]
+    ]
+  },
+  "/Script/UMG.WidgetLayoutLibrary:SlotAsOverlaySlot": {
+    "static": true,
+    "pure": true,
+    "args": [
+      [
+        "Widget",
+        "Object",
+        false,
+        "/Script/UMG.Widget",
+        false,
+        false
+      ],
+      [
+        "ReturnValue",
+        "Object",
+        true,
+        "/Script/UMG.OverlaySlot",
+        false,
+        false
+      ]
+    ]
+  }
+}

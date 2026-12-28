@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ever’s Crosshairs · Editor setup</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1217;color:#ecf4f3;font:16px/1.55 "Segoe UI",system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:40px 34px 72px}
+header,nav,.tool,.title{display:flex;align-items:center;gap:14px}header{padding-bottom:28px}
+h1,h2,h3,p{margin:0 0 14px}h1{font-size:32px;letter-spacing:-1px;line-height:1.1;margin-bottom:5px}h2{font-size:27px;letter-spacing:-.6px}h3{font-size:18px;margin-top:23px}small,.eyebrow{color:#8fb3bf;font-size:12px;letter-spacing:1px;text-transform:uppercase;font-weight:650}
+.tag{margin-left:auto;color:#7ee5bc;font:14px Consolas,monospace}
+nav{border-bottom:1px solid #30414a;gap:0;flex-wrap:wrap}button{cursor:pointer;border:0;border-radius:5px;font:600 14px "Segoe UI",system-ui;padding:12px 16px;color:#0a1e18;background:#76edbe}
+button:hover{filter:brightness(1.12)}button:focus-visible{outline:3px solid white;outline-offset:3px}nav button{background:none;color:#adbfcb;border-radius:0;border-bottom:3px solid transparent;padding:14px 17px}
+nav button[aria-current=true]{color:#7ef5c1;border-bottom-color:#7ef5c1}section{padding:30px 0 4px}ol{padding-left:24px}li{padding-left:5px;margin-bottom:13px}li::marker{color:#7ee5bc;font-weight:bold}
+code{color:#a9e6fa;background:#1a2932;padding:2px 5px;border-radius:3px;font:14px/1.7 Consolas,monospace;overflow-wrap:anywhere}strong,b{color:#fff}
+.tool{padding:15px 17px;border-radius:9px;background:#18252d;margin:18px 0 24px;justify-content:space-between;flex-wrap:wrap;border:1px solid #30444f}.tool small{display:block;color:#a9c2cc;text-transform:none;letter-spacing:0;font-size:13px}.tool button{min-width:156px}
+details{margin:15px 0;background:#111d24;border:1px solid #2c3d46;padding:12px 18px;border-radius:7px}summary{cursor:pointer;color:#c3d7df;font-weight:600}details[open] summary{margin-bottom:15px}
+.muted,footer{color:#a3bac5}footer{font-size:14px;margin-top:26px;border-top:1px solid #30414a;padding-top:22px;display:flex;justify-content:space-between;align-items:center;gap:16px}.note{border-left:3px solid #f4c770;padding:4px 16px;background:#231f18;color:#ffda92;margin:19px 0}
+.next{background:#24353f;color:#bcffe4}#msg{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);max-width:90%;padding:12px 24px;background:#d3fce8;color:#0d251f;box-shadow:0 3px 20px #0008;border-radius:6px;font-weight:bold}#msg:empty{display:none}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:6px 8px;border-bottom:1px solid #26363d}th{color:#9fc4d2}
+textarea{width:100%;height:100px;background:#0c1319;color:white}a{color:#91ddff}svg{flex-shrink:0}
+@media(max-width:650px){main{padding:22px 15px}h1{font-size:23px}.tag{display:none}nav button{font-size:13px;padding:10px 9px}.tool button{width:100%}footer{flex-wrap:wrap}}
+
+select{font:inherit;padding:7px 10px;color:#eefff9;background:#25363e;border-radius:5px;border:1px solid #385662}
+.check{padding:18px;border-radius:9px;background:#18252d}.check textarea{padding:12px;margin:12px auto;border:1px solid #40606a;border-radius:6px;display:block}.check pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#b7fadc;font-size:14px;margin:14px 0 0}
+
+.example{display:grid;grid-template-columns:1fr 304px;align-items:center;gap:24px;margin:18px 0 28px}
+.art{background:#08131e;border:1px solid #273946;border-top:4px solid #38ffbf;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:10px 12px;height:164px;border-radius:2px}
+.art small,.track small{font:600 12px "Segoe UI",sans-serif;letter-spacing:2px}.art i{height:24px;border-radius:3px;flex:1}.art div{display:flex;width:100%;gap:5px}
+.track{margin:15px 0 0;display:flex;align-items:center;gap:10px;color:#adc4ce}.track span{height:9px;border-radius:4px;flex:1;background:linear-gradient(to right,#ff4345,#ffe745,#30ed9b,#2cedff,#8271ff,#ff41d0,#ff4345)}
+@media(max-width:780px){.example{grid-template-columns:1fr}.sampleArt{max-width:304px}}
+
+.first{display:grid;grid-template-columns:1fr 422px;gap:30px;align-items:start;margin:22px auto}
+.ig{background:#0f2330;color:white;border-radius:6px;padding:16px;box-shadow:0 6px 14px #050a1033;border:1px solid #203944}
+.ig h3{margin:0 0 3px;font-size:14px;letter-spacing:.8px}.ig p{color:#b4cbd3;font-size:13px}
+.line{display:grid;align-items:center;grid-template-columns:160fr 152fr 78fr;height:39px;font-size:14px}
+.line em{font-style:normal;text-align:center;font-variant-numeric:tabular-nums}.line span{display:flex;gap:8px}
+.line i,.close{display:block;text-align:center;background:#d5e4e7;color:#102330;border-radius:3px;font:600 17px/30px "Segoe UI",sans-serif;flex:1}
+.line .tint i{background:#38ffbf}.close{margin-top:13px;font-size:14px;line-height:37px}
+.line .rail{height:5px;background:#456778;display:block;position:relative}.rail:after{content:"";background:#43efc1;position:absolute;height:19px;top:-7px;left:var(--v);width:9px;transform:translateX(-50%);border-radius:2px}
+.escrow{background:#1d333e;display:flex;align-items:center;justify-content:space-between;padding:13px;margin:6px 0;color:#fff;font-size:14px}.escrow i{width:19%;height:15px}.escrow code{margin-left:auto;margin-right:10px;padding:2px 7px;background:#0a1720;color:white;border:1px solid #405664;font-size:13px;white-space:nowrap}.escrow{flex-wrap:wrap;row-gap:6px}
+.micro{font-size:13px;color:#9cb3bf;margin-top:9px}
+@media(max-width:900px){.first{grid-template-columns:1fr}.ig{max-width:422px}.line{font-size:13px}}
+</style>
+<main>
+<header><svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="22" fill="none" stroke="#344e56" stroke-width="1.5"/><path d="M3 27H19 M35 27H51 M27 3V19 M27 35V51" stroke="#7ef5c1" stroke-width="3.5"/><circle fill="#fff" cx="27" cy="27" r="2.6"/></svg><div><h1>Ever’s Crosshairs</h1><small>PAYDAY 3 &nbsp; / &nbsp; CrimeFactory &nbsp; / &nbsp; Editor setup</small></div><div class="tag">v0.4.2 &nbsp; • &nbsp; Blueprint source</div></header>
+<nav aria-label="Setup steps"></nav>
+<div class="note"><b>Already on v0.4.1?</b> <button id="jump" class="next">Skip to the preview graph</button> Only step 3 changes. Keep your variables, Designer, F7 and both actors. Compile, Save All and Forge after the edit. If upgrading from v0.4.0, start at step 1.</div>
+
+
+<section data-name="F7 layout">
+<h2>Line up the F7 controls</h2>
+<p>For an existing v0.4.0 project, keep all your current assets and settings. Back up the plugin outside the project, close PAYDAY and use <b>Save All</b> before forging. The upgrade needs two Designer edits and two replacement EventGraphs.</p>
+<div class="first">
+<div>
+<h3>1 &nbsp; Move the value to the end</h3>
+<p>Open <b>WBP_EversRow → Designer → Hierarchy</b>. Keep the Horizontal Box and its current name. Drag <code>ECValue</code> below <code>ECMore</code> so the value is the <b>last sibling</b>. All five widgets must be directly inside the Horizontal Box.</p>
+<table><tr><th>Order</th><th>Variable</th><th>Type</th></tr>
+<tr><td>1</td><td>ECLabel</td><td>Text Block</td></tr>
+<tr><td>2</td><td>ECLess</td><td>Button · −</td></tr>
+<tr><td>3</td><td>ECSlider</td><td>Slider</td></tr>
+<tr><td>4</td><td>ECMore</td><td>Button · +</td></tr>
+<tr><td>5</td><td><b>ECValue</b></td><td>Text Block</td></tr></table>
+<p>Check <b>Is Variable</b> on all five. Keep horizontal slot alignment on <b>Fill</b>, ECValue text centered and ECLabel text left aligned. The new heist graph sets the column widths and spacing. Compile and save.</p>
+<h3>2 &nbsp; Remove the old footer button</h3>
+<p>In <b>WBP_EversLive → Designer</b>, delete only <code>ECSample</code>, including its “Capture spread” label. Keep <code>ECClose</code>. Compile and save the widget. Step 2 replaces the actor references to the removed button.</p>
+</div>
+<div><div class="ig" aria-label="F7 layout reference">
+<h3>EVER'S CROSSHAIRS &nbsp; / &nbsp; F7</h3><p>Spread off &nbsp; / &nbsp; Fixed center gap</p><div class="line"><div>Use saved profile</div><span><i>−</i><i>+</i></span><em>On</em></div>
+<div class="line"><div>Show crosshair</div><span><i>−</i><i>+</i></span><em>On</em></div>
+<div class="line"><div>Bar color</div><span class="tint"><i>−</i><i>+</i></span><em>Green</em></div>
+<div class="line"><div>Bar opacity</div><span class="rail" style="--v:97%"></span><em>1</em></div>
+<div class="line"><div>Bar length</div><span class="rail" style="--v:37.5%"></span><em>12</em></div>
+<div class="line"><div>Bar width</div><span class="rail" style="--v:16.66%"></span><em>2</em></div>
+<div class="line"><div>Center gap</div><span class="rail" style="--v:12.5%"></span><em>4</em></div>
+<div class="line"><div>Dot color</div><span><i>−</i><i>+</i></span><em>White</em></div>
+<div class="line"><div>Dot opacity</div><span class="rail" style="--v:80%"></span><em>0.8</em></div>
+<div class="line"><div>Dot size</div><span class="rail" style="--v:15%"></span><em>3</em></div>
+<div class="line"><div>Weapon spread</div><span><i>−</i><i>+</i></span><em>Off</em></div>
+<div class="close">Close</div></div><p class="micro">Illustration of the F7 layout. Actual fonts and button styles come from your widgets.</p></div></div>
+<details><summary>Optional recovery for missing F7 widgets</summary>
+<p>Only for an empty layout. Create regular User Widgets in the root of EversCrosshairs Content. Leave both EventGraphs empty. Paste the children in Designer or create them by hand.</p>
+<p>WBP_EversRow uses a Horizontal Box root. Follow the order above. Add − and + Text Block children to the two buttons, with focus off. For ECSlider use Horizontal, Mouse Uses Step on, Is Focusable off, Locked off, Visible and Value unbound. Keep label and value at size 13 with wrapping off.</p>
+<div data-copy="Live/Row.txt" data-label="Copy full row" data-note="Empty Horizontal Box only. Skip this if the row exists."></div>
+<p>WBP_EversLive uses a Canvas Panel named ECPanel. Enable Is Variable on the root and all four children, Is Focusable on the User Widget and focus off for its buttons. ECShield comes first at Z order 0, empty and Visible. ECPlate uses the default white Image brush, click-through. ECReadout is a size 14 Text Block with space for two lines. ECClose is a Button containing a “Close” text label.</p>
+<div data-copy="Live/Panel.txt" data-label="Copy panel children" data-note="Select the empty ECPanel Canvas. The graph sizes and positions its children."></div>
+</details></section>
+<section data-name="Heist graph">
+<h2>Replace the F7 actor logic</h2>
+<p>Open <b>BP_EversCrosshairs → EventGraph</b>. Keep all nine existing member variables. The editor creates eleven instances of the row you just edited.</p>
+<ol><li>Keep <b>Event BeginPlay</b>, <b>Event EndPlay</b>, their parent calls and unrelated work. Remove the old mod logic including <code>ECMeasureSpread</code>, <code>ECCloseEditor</code>, <code>ECSettingsChanged</code> and all old ECPlus and ECMinus events.</li>
+<li>Compile, then paste this replacement once. Allow time for Unreal to process the whole graph.</li></ol>
+<div data-copy="Live/Graph.txt" data-label="Copy heist graph" data-note="BP_EversCrosshairs → EventGraph · handles Esc and F7."></div>
+<p>Connect <b>BeginPlay → START</b> on the first Delay and <b>EndPlay → END</b> on the upper Sequence. Preserve the parent calls. Compile and save. There should be no references to ECSample in the actor.</p>
+<p class="note">The same actor still creates the heist settings preview. F7 shows the actual HUD. Leave the existing actor spawn timing and BP_EversMenu in place.</p>
+<details><summary>Existing actor variables</summary><p>ECOriginal uses SBZCrosshairSettings. ECWasVisible, ECActive, ECOpen, ECIncrease, ECReady and ECDragging are Booleans defaulting to false. ECRow is an Integer. ECFloat is a Float. Both numbers default to 0.</p></details>
+</section>
+<section data-name="Esc and Mods">
+<h2>Paste a hex color directly into the field</h2>
+<div class="example"><div>
+<p>The preview stays in the right column while you edit any row in Ever's Crosshairs. The group heading stays visible and the options stay expanded. Each color row has a name, an editable hex value and a compact swatch. Choosing a row activates the swatches above the built-in color sliders.</p>
+<div class="escrow">Bar color &nbsp; / &nbsp; Green<code>38FFBF</code><i style="background:#38ffbf"></i></div>
+<div class="escrow">Dot color &nbsp; / &nbsp; Custom<code>FF997C</code><i style="background:#ff997c"></i></div>
+<p class="micro">Layout illustration. In game, click a hex value, press <b>Ctrl+A</b>, then <b>Ctrl+V</b> and <b>Enter</b>. Use the format shown by PDML. The separate paste button stays hidden.</p>
+</div><div class="sampleArt" aria-label="Illustration of the preview and eight colors above a separate Hue slider">
+<div class="art"><small>BAR COLOR</small>
+<svg viewBox="0 0 44 44" width="44" height="44" aria-hidden="true"><path d="M7 22h10 M27 22h10 M22 7v10 M22 27v10" stroke="#38ffbf" stroke-width="2"/><circle cx="22" cy="22" r="1.4" fill="white"/></svg>
+<div><i style="background:#ffffff"></i><i style="background:#00d3ff"></i><i style="background:#38ffbf"></i><i style="background:#d4ff2f"></i><i style="background:#ffba35"></i><i style="background:#ff452e"></i><i style="background:#ff55b6"></i><i style="background:#a771ff"></i></div></div><div class="track"><small>HUE</small><span></span></div></div></div>
+
+<details><summary>Only for v0.4.0 upgrades · Add the two preview variables</summary>
+<p>Keep the existing preview Designer and its five graph variables. Add these two <b>member variables</b> in My Blueprint.</p>
+<table><tr><th>Name</th><th>Type</th><th>Default</th></tr>
+<tr><td>ECDockSlot</td><td>Overlay Slot · <b>Object Reference</b></td><td>None</td></tr>
+<tr><td>ECOriginalPadding</td><td>Margin · <b>Struct</b></td><td>All zero</td></tr></table>
+<p>Search for <b>Overlay Slot</b> with a space. If it is difficult to find, temporarily add a Slot as Overlay Slot node, right-click its Return Value, and choose Promote to Variable. Name it ECDockSlot. Remove the temporary nodes and keep the variable.</p>
+</details>
+<h3>Replace the preview graph</h3>
+<p><b>From v0.4.1</b>, keep the Designer and all seven existing variables in WBP_EversPreview. No other Blueprint needs updating.</p>
+<p>In <b>WBP_EversPreview → EventGraph</b>, remove the previous implementation, including Construct, Tick, any existing Destruct, ECSettingsChanged and the eight ECChooseInk events. Preserve unrelated logic. Compile the widget. Paste the following graph once.</p>
+<div data-copy="Preview/Graph.txt" data-label="Copy preview" data-note="Native reticle · includes Construct, Tick and Destruct."></div>
+<p>Verify all three white wires. If Unreal skipped an override, add the real widget event and reconnect it.</p>
+<ul><li><b>Event Construct → START</b> on the first Sequence.</li><li><b>Event Tick → Check page at 8 Hz</b> on a Branch.</li><li><b>Event Destruct → Our layout slot still exists?</b> on the cleanup Branch next to Destruct. Keep the other wire from the category exit Sequence connected to that same Branch.</li></ul>
+<p>Leave Class Defaults → Tick Frequency on <b>Auto</b>. Compile and save. Do not paste the fallback on top of the native graph.</p>
+<details><summary>Only if you already use the flat image fallback</summary>
+<p>Keep the five reticle images as visible click-through variables. Use this alternate graph in place of the native one, then check the same three events.</p>
+<div data-copy="Preview/Flat.txt" data-label="Copy alternate preview" data-note="Replaces the native preview graph. Use only one of the two."></div></details>
+<details><summary>Optional recovery for the v0.4 preview Designer</summary>
+<p>Keep ECFound (Boolean), ECLast (String), ECNextScan (Float), ECInkIndex (Integer) and ECInkTarget (String). ECCanvas is the Canvas Panel root, marked Is Variable and Not Hit-Testable (Self Only). Keep ECPlate and ECLine Images and a centered ECCaption Text Block as click-through variables. With the native graph, collapse ECLeft, ECRight, ECTop, ECBottom and ECDot. Eight visible empty Button variables ECChip1 through ECChip8 sit directly under ECCanvas with Is Focusable off.</p>
+<div data-copy="Preview/Swatches.txt" data-label="Copy 8 buttons" data-note="Designer only · paste into ECCanvas once."></div>
+</details></section>
+<section data-name="Check paste">
+<h2>Check the graph you pasted</h2>
+<p>Pick the graph below. In Unreal click its EventGraph, press Ctrl+A then Ctrl+C. Paste here and click Check. The report runs locally. It checks node counts, clipboard links and startup wires. It cannot validate the compiled game.</p>
+<div class="check"><select id="kind" aria-label="Graph to check"><option value="Preview/Graph.txt">WBP_EversPreview</option><option value="Preview/Flat.txt">WBP_EversPreview (fallback)</option><option value="Preview/Host.txt">BP_EversMenu</option><option value="Live/Graph.txt">BP_EversCrosshairs</option></select>
+<textarea id="export" placeholder="Paste exported nodes here" aria-label="Unreal clipboard text"></textarea>
+<button id="audit">Check graph</button> <button class="next" id="clear">Clear</button><pre id="report" role="status"></pre></div>
+
+
+<p>Connect the actor startup wires before checking the actor. The checker cannot see Designer child order, asset paths or runtime layout. Resolve any compiler errors before forging.</p>
+<details><summary>Unchanged menu host for recovery only</summary>
+<p>Skip this if the v0.4.0 menu already works. In BP_EversMenu keep BeginPlay, parent calls and unrelated work. Replace only the old host, then connect BeginPlay to START on the first Delay. Use Spawn Immediately for BP_EversMenu and Spawn On Heist Start for BP_EversCrosshairs. Keep one of each actor.</p>
+<div data-copy="Preview/Host.txt" data-label="Copy menu host" data-note="BP_EversMenu → EventGraph · main menu only."></div>
+</details></section>
+<section data-name="Test">
+<h2>Save, Forge and check in game</h2>
+<p>Close the game, <b>Save All</b>, Validate and Forge EversCrosshairs. Replace the old forged folder in its existing location and keep one enabled copy. Keep your eleven Reticle settings and internal ID unchanged.</p>
+<ol><li><b>F7 in the range.</b> Compare the left and right edges of the slider tracks and −/+ pairs. All values should form one column. Close spans the bottom of the panel. Drag a numeric control, release and reopen to verify the saved value. Try Weapon spread on and off. Center gap should show Auto when spread is on.</li>
+<li><b>Close F7 and open Esc → Mod Settings → Ever's Crosshairs.</b> Click the group title and check that all rows stay open. Switch from Bar length to Bar color, Dot color, and back. Check the card stays in one spot and all the Hue controls are below it. Verify the two color rows have a swatch and editable hex field, with no big paste button. Click a value, use Ctrl+A, Ctrl+V and Enter, then reopen the menu to check the value. Repeat for the other row and confirm they stay independent.</li>
+<li><b>Choose Green for the bars.</b> Set the dot independently with the swatches or Hue. A non-preset shade is labeled Custom. Switch mods, then return. The original spacing should be restored on other pages. Check both colors again after restarting.</li>
+<li><b>Repeat in the main menu.</b> If you change resolution or UI scale while on the page, leave the category and reopen to measure the new position.</li></ol>
+<p class="note">The spread preview is static. It uses a previously saved reference when available, otherwise an example. Weapon spread in gameplay stays dynamic. F7 does not pause the heist.</p>
+<details><summary>Settings IDs and defaults</summary><p>Unchanged from v0.4.0. Keep your existing Reticle group.</p><div style="overflow-x:auto"><table id="rows"></table></div></details>
+</section>
+<footer><span id="progress"></span><button class="next" id="next">Next</button></footer>
+<div id="msg" role="status"></div>
+</main>
+<script>
+const data=__DATA__,rows=__ROWS__;
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+const sections=all("section");let current=0,timer;
+function go(i){current=i;sections.forEach((s,j)=>s.hidden=i!==j);all('nav button').forEach((b,j)=>b.setAttribute('aria-current',i===j?'true':'false'));$('#next').textContent=i===4?'Back to F7':"Next  →  "+sections[i+1].dataset.name;$('#progress').textContent='Step '+(i+1)+' of 5   ·   Local files only';window.scrollTo(0,0)}
+sections.forEach((s,i)=>{const b=document.createElement('button');b.textContent=(i+1)+'   '+s.dataset.name;b.onclick=()=>go(i);$('nav').append(b)});
+$('#next').onclick=()=>go((current+1)%5);
+$('#jump').onclick=()=>go(2);
+function parseBP(text){
+ const nodes=[],counts=new Map(),links=new Set(),pins=new Set();
+ let orphan=0;
+ for(const m of text.matchAll(/^\s*Begin Object Class=\S+\.(K2Node_\w+)\s+Name="([^"]+)"[^\n]*\n([\s\S]*?)^\s*End Object/gm)){
+   const [,type,name,s]=m;
+   const field=s.match(/^\s*(?:FunctionReference|VariableReference|DelegateReference|EventReference)=.*?MemberName="([^"]+)"/m)?.[1]||s.match(/^\s*CustomFunctionName="([^"]+)"/m)?.[1]||'';
+   const key=type.slice(7)+' '+field;
+   if(type!=='K2Node_Event'||['Construct','Tick','Destruct'].includes(field))counts.set(key,(counts.get(key)||0)+1);
+   const exec=s.match(/PinName="execute"[^\n]*/)?.[0]||'';
+   const comment=s.match(/NodeComment="([^"]+)/)?.[1]||'';
+   nodes.push({type,name,s,exec,comment,field});
+   for(const l of s.matchAll(/PinId=([\dA-F]{32}),PinName=.*$/gmi)){
+     const id=name+' '+l[1];pins.add(id);
+     if(l[0].includes('bOrphanedPin=True'))orphan++;
+     for(const r of (l[0].match(/LinkedTo=\(([^)]*)\)/)?.[1]||'').matchAll(/(\w+ [A-F\d]{32}),/gi))links.add(id+'|'+r[1]);
+   }
+ }
+ let broken=0;
+ for(const link of links){
+    const [a,b]=link.split('|');
+    if(!pins.has(b)||!links.has(b+'|'+a))broken++;
+ }
+ return {nodes,counts,broken,orphan};
+}
+function inspectBP(actual,kind,template=data[kind]){
+ const have=parseBP(actual),expect=parseBP(template),notes=[];
+ if(!have.nodes.length)return 'No Blueprint nodes found. Select the entire EventGraph in Unreal and copy it.';
+ for(const [name,total]of expect.counts){
+   const d=total-(have.counts.get(name)||0);
+   if(d>0)notes.push('Missing '+d+' × '+name.trim());
+ }
+ for(const n of have.nodes){
+    if(/^(START|END) - /.test(n.comment)&&!n.exec.includes('LinkedTo='))notes.push('Connect '+n.comment+'.');
+    if(n.field==='MakeColor'&&!n.s.match(/PinName="A"[^\n]*LinkedTo=/))notes.push(n.name+' has a disconnected alpha pin.');
+ }
+ if(kind.startsWith('Preview/')&&kind!=='Preview/Host.txt'){
+    const ev=have.nodes.find(n=>n.type==='K2Node_Event'&&n.field==='Construct');
+    const start=have.nodes.find(n=>n.comment.startsWith('START -'));
+    if(!ev||!start||!start.exec.includes(ev.name+' '))notes.push('Verify Event Construct → START on the first Sequence.');
+    const tick=have.nodes.find(n=>n.type==='K2Node_Event'&&n.field==='Tick');
+    const gate=have.nodes.find(n=>n.comment.startsWith('Check page at 8 Hz'));
+    if(!tick||!gate||!gate.exec.includes(tick.name+' '))notes.push('Verify Event Tick → Check page at 8 Hz.');
+    for(const [target,wanted] of [['ETB_Hex','Visible'],['Button_Paste','Collapsed']]){
+       const sources=have.nodes.filter(n=>n.type==='K2Node_VariableGet'&&n.field===target);
+       const ok=have.nodes.some(n=>n.field==='SetVisibility'&&sources.some(t=>(n.s.match(/PinName="self"[^\n]*/)?.[0]||'').includes(t.name+' '))&&
+         (n.s.match(/PinName="InVisibility"[^\n]*?\bDefaultValue="([^"]+)"/)?.[1]||'').split('::').pop()===wanted);
+       if(!ok)notes.push('Verify Set Visibility for '+target+' is '+wanted+'.');
+    }
+    const end=have.nodes.find(n=>n.type==='K2Node_Event'&&n.field==='Destruct');
+    if(!end||!have.nodes.some(n=>n.comment.startsWith('Our layout slot still exists')&&n.exec.includes(end.name+' ')))notes.push('Verify Event Destruct → layout cleanup.');
+ }
+ if(kind==='Live/Graph.txt'&&have.nodes.some(n=>n.field==='ECMeasureSpread'||n.field==='ECSample'))notes.push('Remove the old Capture spread logic.');
+ if(have.broken)notes.push('Unmatched pin links in the selection · '+have.broken);
+ if(have.orphan)notes.push('Orphaned pins · '+have.orphan);
+ const msg=notes.length?notes.join('\n'):'Expected nodes found. No disconnected startup pins or broken clipboard links detected.';
+ return 'Exported nodes including events · '+have.nodes.length+'\n'+msg;
+}
+$('#audit').onclick=()=>{$('#report').textContent=inspectBP($('#export').value,$('#kind').value)};
+$('#clear').onclick=()=>{$('#export').value='';$('#report').textContent=''};
+all('[data-copy]').forEach(t=>{
+ const key=t.dataset.copy,txt=data[key];
+ const wrap=document.createElement('div'),b=document.createElement('button');
+ wrap.innerHTML='<b>'+key+'</b><small>'+t.dataset.note+'</small>';
+ t.className='tool';b.textContent=t.dataset.label;t.append(wrap,b);
+ b.onclick=async()=>{let ok=false;
+ try{await navigator.clipboard.writeText(txt);ok=true}catch{}
+ if(!ok){let a=t.querySelector('textarea')||document.createElement('textarea');a.value=txt;a.readOnly=true;t.append(a);a.select();try{ok=document.execCommand('copy')}catch{}if(ok)a.remove()}
+ $('#msg').textContent=ok?'Copied  '+key:'Press Ctrl+C to copy the selected text';clearTimeout(timer);timer=setTimeout(()=>$('#msg').textContent='',3000)
+ };
+});
+$('#rows').innerHTML='<tr><th>Row</th><th>Unique ID</th><th>Label</th><th>Type</th><th>Default</th></tr>'+rows.map(([id,label,t,v],i)=>'<tr><td>'+i+'</td><td>'+id+'</td><td>'+label+'</td><td>'+t+'</td><td>'+(Array.isArray(v)?'White':v)+'</td></tr>').join('');
+go(0);
+</script>
+</html>
