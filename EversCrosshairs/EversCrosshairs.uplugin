@@ -1,9 +1,9 @@
 {
 	"FileVersion": 3,
 	"Version": 1,
-	"VersionName": "1.0.0",
+	"VersionName": "1.0.1",
 	"FriendlyName": "Ever's Crosshairs",
-	"Description": "Change your crosshair with a built in menu and preview! (WIP)",
+	"Description": "More ways to change your crosshair!",
 	"Category": "Modding",
 	"CreatedBy": "Ever",
 	"CreatedByURL": "https://modworkshop.net/user/ever",
@@ -26,7 +26,7 @@
 	],
 	"ModPageURL": "https://modworkshop.net/mod/60632",
 	"EnabledByDefault": true,
-	"SemVersion": "1.0.0",
+	"SemVersion": "1.0.1",
 	"ModEnvironment": "Client",
 	"ModLoaderVersion": "EA_0.1.7",
 	"RequiredOnRemote": false
